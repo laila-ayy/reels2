@@ -1,0 +1,405 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f1f1f5;
+  background: #0b0b10;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0b0b10;
+}
+
+button, a {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 0 7%;
+}
+
+.topbar {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #22222b;
+  gap: 25px;
+}
+
+.brand {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.brand span {
+  color: #a78bfa;
+}
+
+.tagline {
+  color: #777784;
+  font-size: 13px;
+}
+
+.profile {
+  margin-left: auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #282336;
+  color: #c4b5fd;
+  font-weight: 700;
+}
+
+.feed-layout {
+  display: grid;
+  grid-template-columns: 180px minmax(400px, 700px) 180px;
+  justify-content: space-between;
+  gap: 45px;
+  padding-top: 55px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.sidebar, .right-panel {
+  padding-top: 15px;
+}
+
+.side-label, .eyebrow {
+  color: #777784;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  margin-bottom: 22px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 8px;
+  color: #92919e;
+  background: transparent;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.sidebar button:hover {
+  background: #191820;
+  color: white;
+}
+
+.sidebar button.active {
+  color: #c4b5fd;
+  background: #211c30;
+}
+
+.sidebar-bottom {
+  margin-top: 100px;
+  color: #777784;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.sidebar-bottom small {
+  color: #51515d;
+}
+
+.feed-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 27px;
+}
+
+.feed-heading h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 29px;
+  letter-spacing: -1px;
+}
+
+.feed-heading .eyebrow {
+  margin-bottom: 8px;
+}
+
+.counter {
+  color: #777784;
+  font-size: 12px;
+  padding-bottom: 5px;
+}
+
+.insight-card {
+  min-height: 480px;
+  border: 1px solid #2a2934;
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 90% 5%, #28213d 0%, transparent 42%),
+    linear-gradient(145deg, #191820, #111116 75%);
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 25px 70px #00000030;
+}
+
+.card-top, .card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #c4b5fd;
+  background: #302747;
+  border: 1px solid #493b65;
+  padding: 7px 11px;
+  border-radius: 5px;
+}
+
+.content-type {
+  font-size: 9px;
+  color: #92919e;
+  letter-spacing: 1px;
+}
+
+.card-content {
+  padding: 42px 0;
+  max-width: 560px;
+}
+
+.number {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 19px;
+}
+
+.card-content h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(27px, 3.2vw, 39px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin-bottom: 22px;
+}
+
+.description {
+  font-size: 14px;
+  color: #aaa9b5;
+  line-height: 1.9;
+  max-width: 510px;
+}
+
+.takeaway {
+  margin-top: 28px;
+  border-left: 2px solid #a78bfa;
+  padding: 4px 0 4px 16px;
+}
+
+.takeaway span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #a78bfa;
+}
+
+.takeaway p {
+  margin-top: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6e1f5;
+}
+
+.card-bottom {
+  border-top: 1px solid #302e3a;
+  padding-top: 20px;
+}
+
+.source {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #92919e;
+  font-size: 11px;
+}
+
+.source-dot {
+  width: 6px;
+  height: 6px;
+  background: #a78bfa;
+  border-radius: 50%;
+}
+
+.card-bottom a {
+  color: #c4b5fd;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.card-bottom a:hover {
+  color: white;
+}
+
+.feed-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.feed-controls button {
+  border: 1px solid #302e3a;
+  background: #15141b;
+  color: #aaa9b5;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.feed-controls button:hover {
+  border-color: #a78bfa;
+  color: white;
+}
+
+.feed-controls .next {
+  background: #a78bfa;
+  color: #100d18;
+  border-color: #a78bfa;
+  font-weight: 700;
+}
+
+.feed-controls .next:hover {
+  background: #b9a5ff;
+  color: #100d18;
+}
+
+.hint {
+  text-align: center;
+  margin-top: 18px;
+  color: #60606d;
+  font-size: 11px;
+}
+
+.stat-card, .about-card {
+  border: 1px solid #282730;
+  background: #15141b;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.stat-card span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  color: #92919e;
+}
+
+.stat-card strong {
+  display: block;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 35px;
+  margin: 10px 0 2px;
+}
+
+.stat-card small {
+  color: #777784;
+  font-size: 11px;
+}
+
+.about-icon {
+  color: #a78bfa;
+  font-size: 22px;
+}
+
+.about-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  margin: 12px 0 7px;
+  font-size: 16px;
+}
+
+.about-card p {
+  color: #92919e;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+@media (max-width: 1050px) {
+  .feed-layout {
+    grid-template-columns: 150px minmax(350px, 700px);
+  }
+
+  .right-panel {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .app {
+    padding: 0 18px;
+  }
+
+  .topbar {
+    height: 68px;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  .feed-layout {
+    display: block;
+    padding-top: 30px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .insight-card {
+    min-height: 470px;
+    padding: 22px;
+  }
+
+  .card-content {
+    padding: 35px 0;
+  }
+
+  .card-content h2 {
+    font-size: 30px;
+  }
+
+  .feed-controls {
+    flex-wrap: wrap;
+  }
+
+  .feed-controls button {
+    flex: 1;
+  }
+}
